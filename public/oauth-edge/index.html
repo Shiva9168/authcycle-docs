@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AuthCycle OAuth Redirect</title>
+</head>
+<body>
+  <script>
+    const authInfo = window.location.search;
+    window.location.replace(
+      "https://YOUR_EDGE_EXTENSION_ID.chromiumapp.org/" + authInfo
+    );
+  </script>
+  <p>Signed in successfully! Redirecting...</p>
+</body>
+</html>
