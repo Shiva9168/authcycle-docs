@@ -15,5 +15,5 @@ To avoid losing codes in the future, download a backup file or enable cloud back
 ### Account Recovery Links
 
 - [Google](https://support.google.com/accounts/answer/185834)
-- [X (Twitter)](https://help.twitter.com/en/managing-your-account/issues-with-login-authentication)
+- [X (Twitter)](https://help.x.com/en/managing-your-account/issues-with-login-authentication)
 - [Facebook](https://www.facebook.com/help/147926301947841)
