@@ -35,9 +35,7 @@ export default defineConfig({
         items: [
           { text: "Account Types", link: "/docs/account-types" },
           { text: "Lost Codes & Recovery", link: "/docs/lost-codes" },
-          { text: "Chrome Issues", link: "/docs/chrome-issues" },
-          { text: "Firefox Issues", link: "/docs/firefox-issues" },
-          { text: "Edge Issues", link: "/docs/edge-issues" },
+          { text: "Browser Issues", link: "/docs/browser-issues" },
           { text: "Getting Debug Info", link: "/docs/debug-info" },
         ],
       },

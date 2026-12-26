@@ -15,7 +15,7 @@ title: Documentation
 
 - [Account Types](/docs/account-types)
 - [Lost Codes & Recovery](/docs/lost-codes)
-- [Chrome Issues](/docs/chrome-issues) · [Firefox Issues](/docs/firefox-issues) · [Edge Issues](/docs/edge-issues)
+- [Browser Issues](/docs/browser-issues)
 - [Getting Debug Info](/docs/debug-info)
 
 ## Privacy
