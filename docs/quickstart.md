@@ -10,7 +10,7 @@ This guide walks through adding a 2FA account and locking your vault with a pass
 
 Make sure AuthCycle is installed and pinned to your browser toolbar so you can open it in one click.
 
-![pin to toolbar](/assets/quickstart/pin-to-toolbar.png)
+![pin to toolbar](/assets/quickstart/pin-to-toolbar.webp)
 
 ## Option 1: Scan a QR Code (Fastest)
 
@@ -18,7 +18,7 @@ Make sure AuthCycle is installed and pinned to your browser toolbar so you can o
 2. Click the **AuthCycle** icon in your toolbar.
 3. Click the **Scan QR** icon in the top-right header.
 
-   ![click qr button](/assets/quickstart/add-qr.png)
+   ![click qr button](/assets/quickstart/add-qr.webp)
 
 4. Click and drag a box around the QR code on the page.
 
@@ -26,21 +26,19 @@ Make sure AuthCycle is installed and pinned to your browser toolbar so you can o
 
 5. The account is added immediately and starts showing your 6-digit code.
 
+   ![Example account entry](/assets/quickstart/example-entry.webp)
+
 ## Option 2: Type the Setup Key Manually
 
 If a website shows a text key instead of a QR code (or won't let you scan):
 
-1. Click the **Edit** (pencil) icon in the header.
+1. Click **+** in the header to add a new account.
 
-   ![manual entry](/assets/quickstart/click-edit.png)
+   ![manual entry](/assets/quickstart/click-add.webp)
 
-2. Click **+** to add a new account.
+2. Choose **Manual Entry**, enter the website name (Issuer) and the secret key, then click **OK**.
 
-   ![manual entry](/assets/quickstart/click-add.png)
-
-3. Choose **Manual Entry**, enter the website name (Issuer) and the secret key, then click **OK**.
-
-   ![add account](/assets/quickstart/add-account.png)
+   ![add account](/assets/quickstart/add-account.webp)
 
 ## Set a Password (Recommended)
 

@@ -4,50 +4,33 @@ title: Getting Debugging Information
 
 # Getting Debugging Information
 
-Follow these steps to report detailed debugging information.
+Follow these steps to collect error messages when reporting a bug.
 
 - [Chrome](#chrome)
 - [Firefox](#firefox)
 
----
-
 ## Chrome
 
-1. Open AuthCycle
-2. Right click AuthCycle and click "Inspect"
+1. Open AuthCycle.
+2. Right-click inside the popup and click **Inspect**.
 
-![step2](/assets/debugging-screenshots/chrome/step2.png)
+   ![Right-click AuthCycle and select Inspect](/assets/debugging-screenshots/chrome/step2.webp)
 
-3. Go to the "Console" tab
+3. Go to the **Console** tab.
 
-![step5](/assets/debugging-screenshots/chrome/step3.png)
+   ![Open the Console tab in Chrome DevTools](/assets/debugging-screenshots/chrome/step3.webp)
 
-4. Copy and paste any messages into the issue description
-
-![step4](/assets/debugging-screenshots/chrome/step4.png)
-
----
+4. Copy and paste any error messages into your issue report.
 
 ## Firefox
 
-1. Go to `about:debugging`
-2. Check the box that says "Enable add-on debugging"
+1. Go to `about:debugging` and click **This Firefox**.
+2. Find **AuthCycle - 2FA Authenticator** and click **Inspect**.
 
-![step2](/assets/debugging-screenshots/firefox/step2.png)
+   ![Click Inspect next to AuthCycle in Firefox about:debugging](/assets/debugging-screenshots/firefox/step2.webp)
 
-3. Click the link that says "Debug" under AuthCycle 
+3. In the Developer Tools window that opens, switch to the **Console** tab.
 
-![step3](/assets/debugging-screenshots/firefox/step3.png)
+   ![Switch to the Console tab in Firefox Developer Tools](/assets/debugging-screenshots/firefox/step3.webp)
 
-4. Click "Ok"
-
-![step4](/assets/debugging-screenshots/firefox/step4.png)
-
-5. Make sure that you are on the console tab
-
-![step5](/assets/debugging-screenshots/firefox/step5.png)
-
-6. Open AuthCycle again
-7. Copy and paste any messages into the issue description
-
-![step7](/assets/debugging-screenshots/firefox/step7.png)
+4. Open AuthCycle again to reproduce the issue, then copy and paste any messages into your issue report.

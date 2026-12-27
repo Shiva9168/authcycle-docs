@@ -8,7 +8,7 @@ Always keep a backup of your codes. If you lose access to your browser or switch
 
 ## Save a Backup File to Your Computer
 
-![backup menu](/assets/quickstart/backup-menu1.png)
+![backup menu](/assets/quickstart/backup-menu1.webp)
 
 1. Open the **Backup** tab in AuthCycle.
 2. Click **Download Backup File**.
@@ -36,20 +36,20 @@ OneDrive backup is currently disabled in the UI, though the code remains in the 
 1. Open **Backup** and click the cloud service you want to connect.
 2. Sign in and allow access when prompted.
 
-![backup menu](/assets/quickstart/backup-menu2.png)
+![backup menu](/assets/quickstart/backup-menu2.webp)
 
 > It may take a few seconds for the sign-in window to appear.
 
 Once connected, your linked account appears in the backup screen, and backups are saved encrypted by default when you have a password set.
 
-![cloud backup](/assets/quickstart/cloud-backup.png)
+![cloud backup](/assets/quickstart/cloud-backup.webp)
 
 ## Restore / Import a Backup
 
 1. Open **Backup** and click **Import Backup**.
 2. A new tab opens with three ways to import: **Import Backup File**, **Import QR Image Backup**, and **Import Text Backup**.
 
-![import backup](/assets/quickstart/import-backup.png)
+![import backup](/assets/quickstart/import-backup.webp)
 
 ::: warning Importing Replaces Matching Entries
 If you already have accounts saved in AuthCycle, importing a backup can overwrite or replace matching entries. Download a fresh backup first if you aren't sure.
