@@ -7,15 +7,15 @@ type BrowserKey = "chrome" | "edge" | "firefox";
 const STORES: Record<BrowserKey, { label: string; url: string }> = {
   chrome: {
     label: "Add to Chrome",
-    url: "https://chromewebstore.google.com/detail/TODO",
+    url: "https://chromewebstore.google.com/detail/jepgdfihnhhjhbcljghedaafdpdmapee",
   },
   edge: {
     label: "Add to Edge",
-    url: "https://microsoftedge.microsoft.com/addons/detail/TODO",
+    url: "https://microsoftedge.microsoft.com/addons/detail/chjjndiamihccmmgehijjoipnopdniom",
   },
   firefox: {
     label: "Add to Firefox",
-    url: "https://addons.mozilla.org/firefox/addon/TODO/",
+    url: "https://addons.mozilla.org/en-US/firefox/addon/authcycle-2fa-authenticator/",
   },
 };
 

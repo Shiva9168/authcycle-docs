@@ -15,7 +15,7 @@ This page is for developers and contributors who want to build AuthCycle from so
 
 ```bash
 git clone https://github.com/Shiva9168/Authenticator.git
-cd AuthCycle
+cd Authenticator
 npm install
 ```
 
@@ -26,7 +26,7 @@ npm install
 | `npm run chrome` | `chrome/` | Build the Chrome MV3 extension |
 | `npm run firefox` | `firefox/` | Build the Firefox extension |
 | `npm run edge` | `edge/` | Build the Edge extension |
-| `npm run prod` | release zips | Production build for all targets |
+| `npm run prod` | `release/` | Unpacked production builds for `chrome/`, `edge/`, and `firefox/` |
 
 After running `npm run chrome`, load the generated `chrome/` directory as an unpacked extension in `chrome://extensions` with **Developer mode** enabled.
 
@@ -34,7 +34,7 @@ After running `npm run chrome`, load the generated `chrome/` directory as an unp
 
 ```bash
 npm run typecheck   # vue-tsc --noEmit
-npm run test:unit   # Mocha unit tests (crypto-v4, OTP, migration, lock, backups)
+npm run test:unit   # Mocha unit tests (argon, crypto-v4, OTP, otpauth, migration, lock, oauth, backups, storage)
 ```
 
 ## Tech Stack
@@ -42,6 +42,7 @@ npm run test:unit   # Mocha unit tests (crypto-v4, OTP, migration, lock, backups
 - **Frontend:** Vue 3, Pinia, TypeScript, SCSS, SortableJS
 - **Build:** Webpack 5, `vue-tsc`, ESLint, Prettier
 - **Crypto:** Web Crypto API (`HKDF`, `AES-GCM`), `@noble/hashes/argon2` in a Web Worker (`src/argon-worker.ts`)
+- **OAuth:** Store extension-ID redirect mapping in `src/config/oauth.ts`; OAuth client credentials live in `src/models/credentials.ts` (required for `npm run prod`, excluded from Git via `--skip-worktree`).
 
 ## Contributing
 
