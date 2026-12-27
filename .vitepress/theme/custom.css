@@ -206,8 +206,27 @@
 
 .vp-doc img,
 .vp-doc video {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: min(100%, 480px);
+  max-height: 360px;
+  object-fit: contain;
+  margin: 14px 0;
   border-radius: 8px;
   border: 1px solid var(--vp-c-divider);
+}
+
+.vp-doc img {
+  cursor: zoom-in;
+}
+
+@media (max-width: 640px) {
+  .vp-doc img,
+  .vp-doc video {
+    max-width: 100%;
+    max-height: 55svh;
+  }
 }
 
 .vp-doc .custom-block {

@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import DefaultTheme, { VPButton } from "vitepress/theme";
 import HomeInstallButton from "./HomeInstallButton.vue";
+import ImageLightbox from "./ImageLightbox.vue";
 
 const { Layout } = DefaultTheme;
 </script>
@@ -17,6 +18,9 @@ const { Layout } = DefaultTheme;
           href="https://github.com/Shiva9168/Authenticator"
         />
       </div>
+    </template>
+    <template #layout-bottom>
+      <ImageLightbox />
     </template>
   </Layout>
 </template>
