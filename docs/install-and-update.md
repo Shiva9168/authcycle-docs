@@ -12,10 +12,6 @@ The easiest way to install AuthCycle is from your browser's official extension s
 - **Microsoft Edge:** [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/chjjndiamihccmmgehijjoipnopdniom) *(or install from the Chrome Web Store)*
 - **Firefox:** [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/authcycle-2fa-authenticator/) *(Firefox 140.0+)*
 
-::: info Store Review Status
-Chrome Web Store and Firefox Add-ons listings are currently under review. If you're using a Chromium-based browser, you can install now from [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/chjjndiamihccmmgehijjoipnopdniom) or [GitHub Releases](https://github.com/Shiva9168/Authenticator/releases).
-:::
-
 After installing, click the puzzle-piece icon in your browser toolbar and pin **AuthCycle** so it stays easy to reach.
 
 ## Install Manually (GitHub Releases)
