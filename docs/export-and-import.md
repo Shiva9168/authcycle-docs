@@ -55,7 +55,17 @@ If you already have accounts saved in AuthCycle, importing a backup can overwrit
 
 ### Which Import Option Should I Use?
 
-- **Import Backup File:** Drag and drop (or choose) a `.json` or `.txt` file from AuthCycle (either downloaded to your computer or saved in the `Authenticator Backups` folder on Drive/Dropbox/OneDrive as `yyyymmdd.json`). If the backup is password-protected, enter the password you used when exporting it.
+- **Import Backup File:** Drag and drop (or choose) a `.json`, `.2fas`, or `.txt` file from AuthCycle (either downloaded to your computer or saved in the `Authenticator Backups` folder on Drive/Dropbox/OneDrive as `yyyymmdd.json`) or a supported external authenticator app. If the backup is password-protected, enter the password you used when exporting it.
 - **Import QR Image Backup:** Choose this if you have screenshots or photos of QR codes (you can select multiple images at once).
   > **Moving from Google Authenticator?** In Google Authenticator, open the menu (`⋮`) -> **Transfer accounts** -> **Export accounts**, select up to **5 accounts at a time** (Google allows 10, but smaller batches avoid scan errors), take a screenshot of the QR code, and import that image here.
 - **Import Text Backup:** Choose this if you copied your backup text or `otpauth://` links directly.
+
+### Supported External Backup Formats
+
+| App | File Format | Encrypted Backup Support | Preserved Metadata |
+| --- | --- | --- | --- |
+| **Upstream Authenticator** | `.json` | Yes (Argon2id + AES-256-CBC) | Issuer, account, secret, type, algorithm, digits, period, counter |
+| **Aegis** | `.json` | Yes (scrypt + AES-256-GCM) | Groups, favorites (pinned), notes (capped at 120 chars) |
+| **2FAS** | `.2fas` | Yes (PBKDF2-SHA256 + AES-256-GCM) | Groups, algorithm, digits, period, counter |
+| **Ente Auth** | `.txt` | Plaintext `.txt` supported (encrypted `.json` in the works) | All fields included in `otpauth://` URIs |
+| **Bitwarden** | `.json` | Plaintext only (export unencrypted JSON) | Folders (as groups), favorites (pinned), notes (capped at 120 chars) |
