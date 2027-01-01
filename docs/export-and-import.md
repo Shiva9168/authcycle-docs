@@ -8,7 +8,7 @@ Always keep a backup of your codes. If you lose access to your browser or switch
 
 ## Save a Backup File to Your Computer
 
-![backup menu](/assets/quickstart/backup-menu1.webp)
+![backup menu](/assets/quickstart/backup-menu.webp)
 
 1. Open the **Backup** tab in AuthCycle.
 2. Click **Download Backup File**.
@@ -35,8 +35,6 @@ OneDrive backup is currently disabled in the UI, though the code remains in the 
 
 1. Open **Backup** and click the cloud service you want to connect.
 2. Sign in and allow access when prompted.
-
-![backup menu](/assets/quickstart/backup-menu2.webp)
 
 > It may take a few seconds for the sign-in window to appear.
 
