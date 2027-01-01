@@ -36,7 +36,7 @@ If a website shows a text key instead of a QR code (or won't let you scan):
 
    ![manual entry](/assets/quickstart/click-add.webp)
 
-2. Choose **Manual Entry**, enter the website name (Issuer) and the secret key, then click **OK**.
+2. Choose **Manual Entry**, enter the website name (Issuer) and the secret key, then click **OK**. If the secret or issuer + account already exists in your vault, AuthCycle shows an inline duplicate warning before saving.
 
    ![add account](/assets/quickstart/add-account.webp)
 
@@ -45,5 +45,12 @@ If a website shows a text key instead of a QR code (or won't let you scan):
 By default, accounts are saved without a password lock. To protect them:
 
 1. Open the **Settings** tab at the bottom and click **Security**.
-2. Enter a password and confirm it, then click **OK**.
+2. Enter a password and confirm it, then click **OK** (buttons stay disabled until required fields are filled and valid).
 3. From now on, AuthCycle will ask for your password when your browser starts or after the auto-lock timer expires.
+4. To remove an existing password later, enter your current password and **hold Remove for 3 seconds**.
+
+## Everyday Tips
+
+- **Quick copy:** While on the **Vault** tab (outside Search and Edit mode), press `1`–`9` to copy the matching visible account's code immediately.
+- **Side Panel / Sidebar:** Open the header `⋯` menu and choose **Open side panel** (or **Pop out window**) to keep codes visible while switching tabs.
+- **Privacy & timers:** Open **Settings → Preferences** to toggle **Hide Codes**, switch **Timer Style** between **Ring** and **Bar**, or enable **Compact Density**.

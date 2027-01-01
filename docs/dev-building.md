@@ -34,12 +34,13 @@ After running `npm run chrome`, load the generated `chrome/` directory as an unp
 
 ```bash
 npm run typecheck   # vue-tsc --noEmit
-npm run test:unit   # Mocha unit tests (argon, crypto-v4, OTP, otpauth, migration, lock, oauth, backups, storage)
+npm run test:unit   # Mocha unit tests (56 passing: argon, crypto-v4, OTP, otpauth, migration, qr-decode, lock, oauth, backups, storage)
 ```
 
 ## Tech Stack
 
-- **Frontend:** Vue 3, Pinia, TypeScript, SCSS, SortableJS
+- **Frontend:** Vue 3, Pinia, TypeScript, modular SCSS (`sass/_tokens.scss`, `_popup-vault.scss`, `_popup-pages.scss`, `_popup-menus.scss`), locally bundled **Inter** + **JetBrains Mono** fonts, SortableJS
+- **QR Decoding:** `@zxing/library` running in the background (`src/models/qr-decode.ts`)
 - **Build:** Webpack 5, `vue-tsc`, ESLint, Prettier
 - **Crypto:** Web Crypto API (`HKDF`, `AES-GCM`), `@noble/hashes/argon2` in a Web Worker (`src/argon-worker.ts`)
 - **OAuth:** Store extension-ID redirect mapping in `src/config/oauth.ts`; OAuth client credentials live in `src/models/credentials.ts` (required for `npm run prod`, excluded from Git via `--skip-worktree`).

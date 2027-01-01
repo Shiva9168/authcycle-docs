@@ -12,7 +12,7 @@ Always keep a backup of your codes. If you lose access to your browser or switch
 
 1. Open the **Backup** tab in AuthCycle.
 2. Click **Download Backup File**.
-   - **If you have set a password** (in **Menu -> Security**), the downloaded `.json` file is automatically encrypted with your password.
+   - **If you have set a password** (in **Settings -> Security**), the downloaded `.json` file is automatically encrypted with your password.
    - **If you have NOT set a password**, AuthCycle warns you and exports an unencrypted file. Anyone who opens that file can read your 2FA keys.
 
 Unencrypted `.txt` backups use a standard format that works with other 2FA apps too. See [Standard Backup Format](/docs/otp-backup) for compatible apps.
@@ -23,7 +23,7 @@ Unencrypted `.txt` backups use a standard format that works with other 2FA apps 
 Unencrypted backup files expose your 2FA secrets in plain text. Set a password in **Settings -> Security** before downloading a backup whenever possible.
 :::
 
-> **Tip:** To transfer a single account to your phone, hover over it (in non-compact view) or tap **Edit** (pencil) in the header and click its **QR** icon.
+> **Tip:** To transfer or edit a single account, hover over it (in non-compact view) to access **QR**, **Pin**, and `⋯` (**Edit**, **Copy account**, **Move to group**, **Delete** with 6-second Undo), or tap **Edit** (pencil) in the header.
 
 ## Automatic Cloud Backups
 
@@ -57,7 +57,7 @@ If you already have accounts saved in AuthCycle, importing a backup can overwrit
 
 ### Which Import Option Should I Use?
 
-- **Import Backup File:** Choose this if you have a `.json` or `.txt` file from AuthCycle (either downloaded to your computer or saved in the `Authenticator Backups` folder on Drive/Dropbox/OneDrive as `yyyymmdd.json`). If the backup is password-protected, enter the password you used when exporting it.
+- **Import Backup File:** Drag and drop (or choose) a `.json` or `.txt` file from AuthCycle (either downloaded to your computer or saved in the `Authenticator Backups` folder on Drive/Dropbox/OneDrive as `yyyymmdd.json`). If the backup is password-protected, enter the password you used when exporting it.
 - **Import QR Image Backup:** Choose this if you have screenshots or photos of QR codes (you can select multiple images at once).
   > **Moving from Google Authenticator?** In Google Authenticator, open the menu (`⋮`) -> **Transfer accounts** -> **Export accounts**, select up to **5 accounts at a time** (Google allows 10, but smaller batches avoid scan errors), take a screenshot of the QR code, and import that image here.
 - **Import Text Backup:** Choose this if you copied your backup text or `otpauth://` links directly.
